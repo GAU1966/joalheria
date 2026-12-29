@@ -127,7 +127,7 @@
       color: var(--gold-hover);
     }
 
-    /* Containers e seções */
+    /* Layout base */
     .container {
       max-width: var(--max-width);
       margin: 0 auto;
@@ -267,7 +267,7 @@
       margin-top: 12px;
     }
 
-    /* Faixa escura: Diferencial da Oficina Real */
+    /* Faixa escura */
     .dark-band {
       background-color: var(--dark);
       color: #f4efe6;
@@ -481,7 +481,7 @@
       font-size: 0.95rem;
     }
 
-    /* Contato / Briefing e Localização */
+    /* Contato e Localização */
     .contact-card {
       max-width: 640px;
       margin: 0 auto;
@@ -592,68 +592,63 @@
       margin: 14px 0 0;
     }
 
-    /* WhatsApp Flutuante */
+    /* Botão Flutuante WhatsApp */
     .whatsapp-float {
       position: fixed;
       bottom: 22px;
       right: 22px;
       background-color: #25d366;
       border-radius: 50%;
-      width: 58px;
-      height: 58px;
+      width: 60px;
+      height: 60px;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
-      z-index: 999;
-      transition: transform 0.2s ease;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+      z-index: 1001;
+      transition: transform 0.2s ease, background-color 0.2s ease;
     }
 
     .whatsapp-float:hover {
-      transform: scale(1.06);
+      transform: scale(1.07);
+      background-color: #20bd5a;
     }
 
-    .whatsapp-float img {
-      width: 30px;
-      height: 30px;
+    .whatsapp-float svg {
+      width: 32px;
+      height: 32px;
+      fill: #ffffff;
+      display: block;
     }
 
-    /* Footer */
+    /* Rodapé */
     footer {
       background-color: var(--dark);
       color: #b8b2a7;
       text-align: center;
-      padding: 46px 24px;
+      padding: 44px 24px 52px;
       font-size: 0.9rem;
     }
 
     .footer-social {
-      margin-bottom: 22px;
+      margin-bottom: 18px;
     }
 
     .footer-social a {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 22px;
-      border: 1px solid rgba(196, 155, 54, 0.45);
-      border-radius: 999px;
-      color: #f4efe6;
-      text-decoration: none;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 0.92rem;
-      font-weight: 600;
-      transition: background-color 0.25s ease, border-color 0.25s ease;
+      display: inline-block;
+      line-height: 0;
+      border-radius: 12px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
     }
 
     .footer-social a:hover {
-      background-color: rgba(196, 155, 54, 0.16);
-      border-color: var(--gold);
+      transform: scale(1.08);
+      opacity: 0.92;
     }
 
-    .footer-social img {
-      width: 34px;
-      height: 34px;
+    .footer-social svg {
+      width: 48px;
+      height: 48px;
       display: block;
     }
 
@@ -747,7 +742,6 @@
         </div>
 
         <div class="hero-media">
-          <!-- Recomendação: baixe esta imagem para a pasta do site (ex: bancada.jpg) para não depender de servidor externo -->
           <img
             class="hero"
             src="https://img1.wsimg.com/isteam/ip/ff094da8-9256-442a-909a-7f06bc56313c/jewelry-repair-near-me.jpg"
@@ -799,7 +793,7 @@
       </div>
     </section>
 
-    <!-- 3. PORTFÓLIO (MANTENDO AS 3 IMAGENS ATUAIS COM ESTRUTURA DE FICHA TÉCNICA) -->
+    <!-- 3. PORTFÓLIO -->
     <section id="galeria">
       <div class="container">
         <div class="section-header">
@@ -811,7 +805,6 @@
         </div>
 
         <div class="gallery">
-          <!-- Personalize o título, a linha técnica e o texto alt abaixo conforme a foto 1 -->
           <figure class="piece-card">
             <img src="402707_314726928580164_504772879_n.jpg" alt="Joia artesanal confeccionada à mão no ateliê A. & O. Gaudencio Orso em Porto Alegre" />
             <figcaption>
@@ -820,7 +813,6 @@
             </figcaption>
           </figure>
 
-          <!-- Personalize a linha técnica abaixo com detalhes de peso/gema, se houver -->
           <figure class="piece-card">
             <img src="anel_arco_ouro18k.jpg" alt="Anel Arco em Ouro 18K forjado manualmente em Porto Alegre" />
             <figcaption>
@@ -829,7 +821,6 @@
             </figcaption>
           </figure>
 
-          <!-- Personalize o título, a linha técnica e o texto alt abaixo conforme a foto 3 -->
           <figure class="piece-card">
             <img src="602300_470592619660260_719886244_n.jpg" alt="Peça de ourivesaria artesanal executada sob medida em Porto Alegre" />
             <figcaption>
@@ -957,7 +948,7 @@
       </div>
     </section>
 
-    <!-- 6. CONTATO COM PRÉ-QUALIFICAÇÃO DIRETO PARA O WHATSAPP -->
+    <!-- 6. CONTATO E AGENDAMENTO -->
     <section id="contato" class="alt-band">
       <div class="container">
         <div class="section-header">
@@ -971,7 +962,6 @@
         <div class="contact-card">
           <div class="location-banner">
             <strong>Localização do atendimento presencial</strong>
-            <!-- Opcional: acrescente sala/conjunto e CEP abaixo, se desejar -->
             <p>Av. Borges de Medeiros, 929 · Centro Histórico · Porto Alegre – RS</p>
             <p class="appointment-warning">
               Atendimento somente com hora marcada, mediante agendamento prévio. Não realizamos atendimento sem reserva ou na hora.
@@ -1028,7 +1018,7 @@
     </section>
   </main>
 
-  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <!-- BOTÃO FLUTUANTE WHATSAPP (SVG EMBUTIDO) -->
   <a
     class="whatsapp-float"
     href="https://wa.me/5551992619386?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20A.%20%26%20O.%20Gaudencio%20Orso%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20para%20atendimento."
@@ -1036,15 +1026,35 @@
     rel="noopener noreferrer"
     aria-label="Agendar pelo WhatsApp"
   >
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.002 3C8.832 3 3 8.832 3 16.002c0 2.536.734 4.9 1.998 6.898L3.69 28.5l5.76-1.264A12.94 12.94 0 0 0 16.002 29C23.172 29 29 23.172 29 16.002 29 8.832 23.172 3 16.002 3zm0 23.72a10.67 10.67 0 0 1-5.442-1.488l-.39-.232-3.418.75.736-3.332-.254-.406A10.67 10.67 0 0 1 5.28 16.002c0-5.912 4.81-10.722 10.722-10.722 5.912 0 10.72 4.81 10.72 10.722 0 5.912-4.808 10.718-10.72 10.718zm5.88-8.028c-.322-.162-1.908-.942-2.204-1.05-.296-.108-.51-.162-.726.162-.216.322-.832 1.05-1.02 1.266-.188.216-.376.242-.698.08-.322-.162-1.362-.502-2.594-1.602-.96-.856-1.608-1.912-1.796-2.234-.188-.322-.02-.496.142-.656.144-.144.322-.376.484-.564.162-.188.216-.322.322-.538.108-.216.054-.404-.026-.564-.08-.162-.726-1.748-.994-2.394-.262-.63-.528-.544-.726-.554l-.618-.01c-.216 0-.564.08-.86.404-.296.322-1.128 1.102-1.128 2.688 0 1.586 1.154 3.118 1.316 3.334.162.216 2.272 3.468 5.504 4.864.768.332 1.368.53 1.836.678.772.246 1.474.212 2.028.128.618-.092 1.908-.78 2.176-1.534.268-.752.268-1.398.188-1.534-.08-.134-.296-.214-.618-.376z" />
+    </svg>
   </a>
 
-  <!-- RODAPÉ COM INSTAGRAM E ENDEREÇO -->
+  <!-- RODAPÉ COM LOGO DO INSTAGRAM (SVG EMBUTIDO) -->
   <footer>
     <div class="footer-social">
-      <a href="https://www.instagram.com/gaudencio_orso" target="_blank" rel="noopener noreferrer">
-        <img src="insta1.png" alt="Instagram A. & O. Gaudencio Orso" />
-        <span>@gaudencio_orso · Acompanhe no Instagram</span>
+      <a
+        href="https://www.instagram.com/gaudencio_orso"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Instagram A. & O. Gaudencio Orso"
+      >
+        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#feda75" />
+              <stop offset="25%" stop-color="#fa7e1e" />
+              <stop offset="50%" stop-color="#d62976" />
+              <stop offset="75%" stop-color="#962fbf" />
+              <stop offset="100%" stop-color="#4f5bd5" />
+            </linearGradient>
+          </defs>
+          <rect width="48" height="48" rx="12" fill="url(#ig-grad)" />
+          <rect x="11" y="11" width="26" height="26" rx="7" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <circle cx="24" cy="24" r="6.2" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <circle cx="31.5" cy="16.5" r="1.8" fill="#ffffff" />
+        </svg>
       </a>
     </div>
 
