@@ -1027,4 +1027,64 @@
     aria-label="Agendar pelo WhatsApp"
   >
     <svg viewBox="0 0 32 32" aria-hidden="true">
-      <path d="M16.002 3C8.832 3 3 8.832 3 16.002c0 2.536.734 4.9 1.998 6.898L3.69 28.5l5.76-1.264A12.94 12.94 0 0 0 16.002 29C23.172 29 29 23.172 29 16.002 29 8.832 23.172 3 16.002 3zm0 23.72a10.67 10.67 0 0 1-5.442-1.488l-.39-.232-3.418.75.736-3.332-.254-.406A10.67 10.67 0 0 1 5.28 16.002c0-5.912 4.81-10.722 10.722-10.722 5.912 0 10.72 4.81 10.72 10.722 0 5.912-4.808 10.718-10.72 10.718zm5.88-8.028c-.322-.162-1.908-.942-2.204-1.05-.296-.108-.51-.162-.726.162-.216.322-.832 1.05-1.02 1.266-.188.216-.376.242-.698.08-.322-.162-1.362-.502-2.594-1.602-.96-.856-1.608-1.912-1.796-2.234-.188-.322-.02-.496.142-.656.144-.144.322-.3
+      <path d="M16.002 3C8.832 3 3 8.832 3 16.002c0 2.536.734 4.9 1.998 6.898L3.69 28.5l5.76-1.264A12.94 12.94 0 0 0 16.002 29C23.172 29 29 23.172 29 16.002 29 8.832 23.172 3 16.002 3zm0 23.72a10.67 10.67 0 0 1-5.442-1.488l-.39-.232-3.418.75.736-3.332-.254-.406A10.67 10.67 0 0 1 5.28 16.002c0-5.912 4.81-10.722 10.722-10.722 5.912 0 10.72 4.81 10.72 10.722 0 5.912-4.808 10.718-10.72 10.718zm5.88-8.028c-.322-.162-1.908-.942-2.204-1.05-.296-.108-.51-.162-.726.162-.216.322-.832 1.05-1.02 1.266-.188.216-.376.242-.698.08-.322-.162-1.362-.502-2.594-1.602-.96-.856-1.608-1.912-1.796-2.234-.188-.322-.02-.496.142-.656.144-.144.322-.376.484-.564.162-.188.216-.322.322-.538.108-.216.054-.404-.026-.564-.08-.162-.726-1.748-.994-2.394-.262-.63-.528-.544-.726-.554l-.618-.01c-.216 0-.564.08-.86.404-.296.322-1.128 1.102-1.128 2.688 0 1.586 1.154 3.118 1.316 3.334.162.216 2.272 3.468 5.504 4.864.768.332 1.368.53 1.836.678.772.246 1.474.212 2.028.128.618-.092 1.908-.78 2.176-1.534.268-.752.268-1.398.188-1.534-.08-.134-.296-.214-.618-.376z" />
+    </svg>
+  </a>
+
+  <!-- RODAPÉ COM LOGO DO INSTAGRAM (SVG EMBUTIDO) -->
+  <footer>
+    <div class="footer-social">
+      <a
+        href="https://www.instagram.com/gaudencio_orso"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Instagram A. & O. Gaudencio Orso"
+      >
+        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#feda75" />
+              <stop offset="25%" stop-color="#fa7e1e" />
+              <stop offset="50%" stop-color="#d62976" />
+              <stop offset="75%" stop-color="#962fbf" />
+              <stop offset="100%" stop-color="#4f5bd5" />
+            </linearGradient>
+          </defs>
+          <rect width="48" height="48" rx="12" fill="url(#ig-grad)" />
+          <rect x="11" y="11" width="26" height="26" rx="7" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <circle cx="24" cy="24" r="6.2" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <circle cx="31.5" cy="16.5" r="1.8" fill="#ffffff" />
+        </svg>
+      </a>
+    </div>
+
+    <p>© 2026 Argenteria &amp; Ourivesaria Gaudencio Orso</p>
+    <address>
+      Av. Borges de Medeiros, 929 · Centro Histórico · Porto Alegre – RS · WhatsApp (51) 99261-9386
+    </address>
+    <p>Joalheria bespoke e ourivesaria artesanal · <strong>Atendimento somente com hora marcada (agendamento prévio)</strong></p>
+  </footer>
+
+  <!-- SCRIPT DO FORMULÁRIO PARA WHATSAPP -->
+  <script>
+    document.getElementById('briefing-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      var nome = document.getElementById('nome').value.trim();
+      var tipo = document.getElementById('tipo').value;
+      var metal = document.getElementById('metal').value;
+      var mensagem = document.getElementById('mensagem').value.trim();
+
+      var texto =
+        'Olá, vim pelo site da A. & O. Gaudencio Orso e gostaria de agendar um horário.\n' +
+        'Nome: ' + nome + '\n' +
+        'Serviço/Projeto: ' + tipo + '\n' +
+        'Metal: ' + metal + '\n' +
+        'Detalhes: ' + mensagem;
+
+      var url = 'https://wa.me/5551992619386?text=' + encodeURIComponent(texto);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+
+</body>
+</html>
