@@ -3,15 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="logo27.png" type="image/png">
-  <title>A. & O. Gaudencio Orso</title>
-  <meta name="description" content="Joias artesanais em Ouro 18K, Prata Britannia e Gemas Naturais. Atendimento personalizado com hora marcada em Porto Alegre. Agende sua visita pelo WhatsApp.">
-  <meta property="og:image" content="https://img1.wsimg.com/isteam/ip/ff094da8-9256-442a-909a-7f06bc56313c/jewelry-repair-near-me.jpg" />
-  <meta name="theme-color" content="#ffd700" />
+  <link rel="icon" href="logo27.png" type="image/png" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet" />
+  <title>A. &amp; O. Gaudencio Orso | Joalheria Bespoke e Ourivesaria Artesanal em Porto Alegre</title>
+  <meta name="description" content="Joalheria bespoke forjada 100% à mão em Porto Alegre. Mais de 25 anos de bancada em Ouro 18K (com opção de usar seu próprio metal), Prata Britannia 958 e gemas naturais. Atendimento com hora marcada." />
+  <link rel="canonical" href="https://www.gaudencioorso.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://www.gaudencioorso.com/" />
+  <meta property="og:title" content="A. &amp; O. Gaudencio Orso | Joalheria Bespoke em Porto Alegre" />
+  <meta property="og:description" content="Joias forjadas à mão na bancada, sob medida, em Ouro 18K, Prata Britannia 958 e gemas naturais. Atendimento presencial agendado em Porto Alegre." />
+  <meta property="og:image" content="https://img1.wsimg.com/isteam/ip/ff094da8-9256-442a-909a-7f06bc56313c/jewelry-repair-near-me.jpg" />
+  <meta name="theme-color" content="#1d1c1a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "JewelryStore",
+    "name": "A. & O. Gaudencio Orso",
+    "legalName": "G. F. F. GONCALVES LTDA",
+    "description": "Ateliê de joalheria bespoke e ourivesaria artesanal em Porto Alegre. Confecção manual sob medida em Ouro 18K, Prata Britannia (958), gemas naturais e restauração de joias.",
+    "url": "https://www.gaudencioorso.com/",
+    "telephone": "+55-51-99261-9386",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Porto Alegre",
+      "addressRegion": "RS",
+      "addressCountry": "BR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/gaudencio_orso"
+    ]
+  }
+  </script>
 
   <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --surface-alt: #f3ede2;
+      --dark: #1d1c1a;
+      --dark-soft: #2c2a27;
+      --text: #2a2927;
+      --text-muted: #5c5852;
+      --gold: #c49b36;
+      --gold-hover: #ad8629;
+      --border: #e6dfd3;
+      --radius: 10px;
+      --max-width: 1080px;
+    }
+
     * {
       box-sizing: border-box;
     }
@@ -22,176 +68,552 @@
 
     body {
       margin: 0;
-      font-family: 'Montserrat', sans-serif;
-      background-color: #fffaf2;
-      color: #333;
-      text-align: center;
-      padding-top: 80px;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-top: 74px;
     }
 
+    h1, h2, h3, nav a, .cta-button, .eyebrow {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Header */
     header {
       position: fixed;
       top: 0;
+      left: 0;
       width: 100%;
-      height: 70px;
-      background-color: #fff;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 30px;
+      min-height: 74px;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
       z-index: 1000;
     }
 
+    .header-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
     header img.logo {
-      height: 50px;
+      height: 48px;
+      display: block;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 22px;
     }
 
     nav a {
-      margin-left: 25px;
       text-decoration: none;
+      font-size: 0.9rem;
       font-weight: 600;
-      color: #333;
-      transition: color 0.3s ease;
+      color: var(--text);
+      transition: color 0.25s ease;
     }
 
     nav a:hover {
-      color: #d4af37;
+      color: var(--gold-hover);
+    }
+
+    /* Containers e seções */
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 72px 0;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-hover);
+      margin-bottom: 14px;
     }
 
     h1 {
-      font-size: 3em;
-      margin-bottom: 0.3em;
-      color: #333;
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+      line-height: 1.15;
+      margin: 0 0 18px;
+      color: var(--dark);
     }
 
-    p {
-      font-family: 'Roboto', sans-serif;
-      font-size: 1em;
-      line-height: 1.6;
-      max-width: 640px;
-      margin: 0 auto 1.5em;
+    h2 {
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
+      line-height: 1.25;
+      margin: 0 0 16px;
+      color: var(--dark);
+    }
+
+    h3 {
+      font-size: 1.08rem;
+      margin: 0 0 10px;
+      color: var(--dark);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 42px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      margin: 0;
+      font-size: 1.02rem;
+    }
+
+    /* Botões */
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin: 28px 0 36px;
     }
 
     .cta-button {
       display: inline-block;
-      padding: 10px 20px;
-      margin: 20px auto;
-      background-color: #ffd700;
-      color: #333;
-      
-      font-size: 0.9em;
-      border-radius: 30px;
+      padding: 14px 26px;
+      background-color: var(--gold);
+      color: var(--dark);
+      font-size: 0.92rem;
+      font-weight: 700;
+      border-radius: 999px;
       text-decoration: none;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-      transition: background-color 0.3s ease;
+      border: 2px solid var(--gold);
+      transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
     }
 
     .cta-button:hover {
-      background-color: #e6c200;
+      background-color: var(--gold-hover);
+      border-color: var(--gold-hover);
+      transform: translateY(-1px);
+    }
+
+    .cta-secondary {
+      background-color: transparent;
+      color: var(--dark);
+      border: 2px solid var(--dark);
+    }
+
+    .cta-secondary:hover {
+      background-color: var(--dark);
+      color: #fff;
+      border-color: var(--dark);
+    }
+
+    /* Hero */
+    .hero-section {
+      text-align: center;
+      padding-top: 56px;
+      padding-bottom: 56px;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.08rem, 2vw, 1.25rem);
+      color: var(--text-muted);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .hero-media {
+      max-width: 900px;
+      margin: 0 auto;
     }
 
     img.hero {
-      max-width: 100%;
-      height: auto;
-      margin: 20px 0;
-      border-radius: 12px;
+      width: 100%;
+      max-height: 460px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+      display: block;
     }
 
-    section {
-      margin: 60px auto;
-      max-width: 1100px;
-      padding: 0 20px;
+    .hero-caption {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 12px;
     }
 
+    /* Faixa escura: Diferencial Bespoke vs E-commerce */
+    .dark-band {
+      background-color: var(--dark);
+      color: #f4efe6;
+    }
+
+    .dark-band h2,
+    .dark-band h3 {
+      color: #ffffff;
+    }
+
+    .dark-band .section-header p {
+      color: #c9c3b8;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .pillar-card {
+      background-color: var(--dark-soft);
+      border: 1px solid rgba(196, 155, 54, 0.25);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      text-align: left;
+    }
+
+    .pillar-card p {
+      margin: 0;
+      color: #d5cfc4;
+      font-size: 0.96rem;
+    }
+
+    /* Galeria */
     .gallery {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-      margin-top: 30px;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 24px;
     }
 
-   
-    .gallery img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease;
-}
+    .piece-card {
+      margin: 0;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      text-align: left;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
 
-    .gallery img:hover {
-      transform: scale(1.05);
+    .piece-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.09);
+    }
+
+    .piece-card img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+    }
+
+    .piece-card figcaption {
+      padding: 18px 20px;
+    }
+
+    .piece-card figcaption strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1rem;
+      color: var(--dark);
+      margin-bottom: 6px;
+    }
+
+    .piece-card figcaption span {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .gallery-footer {
+      text-align: center;
+      margin-top: 34px;
+    }
+
+    /* Processo e Metais */
+    .alt-band {
+      background-color: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .step-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      text-align: left;
+    }
+
+    .step-num {
+      display: inline-block;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--gold-hover);
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .metal-box {
+      background-color: var(--surface);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: left;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    }
+
+    .metal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 16px;
+    }
+
+    .metal-grid p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: left;
+    }
+
+    details {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+    }
+
+    summary {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: var(--dark);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.3rem;
+      color: var(--gold-hover);
+      flex-shrink: 0;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin: 14px 0 0;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Contato / Briefing */
+    .contact-card {
+      max-width: 620px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+      text-align: left;
     }
 
     form {
       display: flex;
       flex-direction: column;
-      gap: 15px;
-      max-width: 500px;
-      margin: 0 auto;
+      gap: 16px;
     }
 
-    input, textarea {
-      padding: 12px;
-      font-size: 1em;
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--dark);
+    }
+
+    input, select, textarea {
+      padding: 12px 14px;
+      font-size: 0.96rem;
       border-radius: 8px;
-      border: 1px solid #ccc;
+      border: 1px solid #cfc7b8;
+      background-color: #fff;
+      color: var(--text);
       font-family: 'Roboto', sans-serif;
     }
 
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--gold-hover);
+      box-shadow: 0 0 0 3px rgba(196, 155, 54, 0.16);
+    }
+
     button[type="submit"] {
-      background-color: #ffd700;
-      color: #333;
-      font-weight: bold;
+      background-color: var(--gold);
+      color: var(--dark);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
       border: none;
-      padding: 12px;
-      border-radius: 30px;
+      padding: 14px 20px;
+      border-radius: 999px;
       cursor: pointer;
-      transition: background-color 0.3s ease;
+      margin-top: 6px;
+      transition: background-color 0.25s ease;
     }
 
     button[type="submit"]:hover {
-      background-color: #e6c200;
+      background-color: var(--gold-hover);
     }
 
+    .contact-note {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin: 14px 0 0;
+    }
+
+    /* WhatsApp Flutuante */
     .whatsapp-float {
       position: fixed;
-      bottom: 20px;
-      right: 20px;
+      bottom: 22px;
+      right: 22px;
       background-color: #25d366;
       border-radius: 50%;
-      width: 60px;
-      height: 60px;
+      width: 58px;
+      height: 58px;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
       z-index: 999;
+      transition: transform 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.06);
     }
 
     .whatsapp-float img {
+      width: 30px;
+      height: 30px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--dark);
+      color: #b8b2a7;
+      text-align: center;
+      padding: 40px 24px;
+      font-size: 0.88rem;
+    }
+
+    .footer-social {
+      margin-bottom: 18px;
+    }
+
+    .footer-social a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #f4efe6;
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .footer-social img {
       width: 32px;
       height: 32px;
     }
 
-    footer {
-      margin-top: 60px;
-      font-size: 0.9em;
-      color: #777;
+    footer p {
+      margin: 6px 0;
     }
 
-    .fade-in {
-      opacity: 0;
-      transform: translateY(20px);
-      animation: fadeIn 1s ease-out forwards;
-    }
+    /* Responsivo */
+    @media (max-width: 720px) {
+      body {
+        padding-top: 108px;
+      }
 
-    @keyframes fadeIn {
-      to {
-        opacity: 1;
-        transform: none;
+      .header-inner {
+        flex-direction: column;
+        padding: 10px 16px;
+        gap: 8px;
+      }
+
+      header img.logo {
+        height: 40px;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      nav a {
+        font-size: 0.82rem;
+      }
+
+      section {
+        padding: 52px 0;
+      }
+
+      .contact-card,
+      .metal-box {
+        padding: 22px 18px;
       }
     }
   </style>
@@ -199,68 +621,339 @@
 <body>
 
   <header>
-<a href="index.html" class="logo">
-    <img src="logo26.png" alt="Logotipo" class="logo" />
-  </a>    
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="galeria.html">Joias</a>
-      <a href="#contato">Contato</a>
-    </nav>
+    <div class="header-inner">
+      <a href="index.html" aria-label="Página inicial A. & O. Gaudencio Orso">
+        <img src="logo26.png" alt="Logotipo A. & O. Gaudencio Orso" class="logo" />
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#processo">Como funciona</a>
+        <a href="galeria.html">Joias</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
   </header>
 
-  <section id="sobre" class="fade-in">
-    <h1>A. & O. Gaudencio Orso</h1>
-    <p style="font-size: 1.4em; color: #555;">Joalheria artesanal. Atendimento exclusivo, com hora marcada.</p>
-    <a href="https://wa.me/5551992619386" target="_blank" class="cta-button">Agendar visita via WhatsApp</a>
-    <img class="hero" src="https://img1.wsimg.com/isteam/ip/ff094da8-9256-442a-909a-7f06bc56313c/jewelry-repair-near-me.jpg" alt="Imagem joalheria" />
-    <p>
-      Com mais de 25 anos no mercado joalheiro, oferecemos criação e produção artesanal de joias personalizadas em Ouro 18K, Prata Britannia (958) e Gemas Naturais. <br /><br />
-      Nosso atendimento é exclusivo, com hora marcada, garantindo discrição, qualidade e excelência em cada etapa do processo. <br /><br />
-      Agende sua visita pelo WhatsApp e conheça de perto o ateliê A. & O. Gaudencio Orso, em Porto Alegre.
-    </p>
-    <a href="https://wa.me/5551992619386" target="_blank" class="cta-button">Agendar visita via WhatsApp</a>
-  </section>
+  <main>
+    <!-- 1. PRIMEIRA DOBRA -->
+    <section id="inicio" class="hero-section">
+      <div class="container">
+        <span class="eyebrow">Porto Alegre · RS · Mais de 25 anos de bancada</span>
+        <h1>A. &amp; O. Gaudencio Orso</h1>
+        <p class="hero-lead">
+          Joalheria <strong>bespoke</strong> forjada 100% à mão. Criamos e restauramos peças únicas em Ouro 18K, Prata Britannia (958) e gemas naturais — sem mostruário pronto, sem fundição em série e com atendimento presencial agendado.
+        </p>
 
-  <section id="galeria" class="fade-in">
-   
-    <div class="gallery">
-      <img src="402707_314726928580164_504772879_n.jpg" alt="Joia 1">
-      <img src="anel_arco_ouro18k.jpg" alt="Joia 2">
-      <img src="602300_470592619660260_719886244_n.jpg" alt="Joia 3">
-    </div>
-  </section>
+        <div class="cta-group">
+          <a
+            href="https://wa.me/5551992619386?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20A.%20%26%20O.%20Gaudencio%20Orso%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto%20sob%20medida."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-button"
+          >
+            Conversar sobre um projeto
+          </a>
+          <a href="#processo" class="cta-button cta-secondary">Como funciona</a>
+        </div>
 
-  <section id="contato" class="fade-in">
-    <h2>Entre em contato</h2>
-    <form action="mailto:joalheria@gmail.com" method="post" enctype="text/plain">
-      <input type="text" name="nome" placeholder="Seu nome" required>
-      <input type="email" name="email" placeholder="Seu e-mail" required>
-      <textarea name="mensagem" placeholder="Sua mensagem" rows="5" required></textarea>
-      <button type="submit">Enviar mensagem</button>
-    </form>
-  </section>
+        <div class="hero-media">
+          <!-- Recomendação: baixe esta imagem para a pasta do site (ex: bancada.jpg) para não depender de servidor externo -->
+          <img
+            class="hero"
+            src="https://img1.wsimg.com/isteam/ip/ff094da8-9256-442a-909a-7f06bc56313c/jewelry-repair-near-me.jpg"
+            alt="Trabalho manual de bancada na ourivesaria A. & O. Gaudencio Orso em Porto Alegre"
+          />
+          <p class="hero-caption">
+            Oficina real em Porto Alegre: atendimento direto com o ourives responsável pela execução da sua joia.
+          </p>
+        </div>
+      </div>
+    </section>
 
-  <a class="whatsapp-float" href="https://wa.me/5551992619386" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    <!-- 2. CONTRASTE REAL: BANCADA VS. E-COMMERCE DE MASSA -->
+    <section id="diferencial" class="dark-band">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Por que escolher uma oficina real</span>
+          <h2>Não vendemos alianças em série pela internet</h2>
+          <p>
+            Encomendar uma joia em ouro ou prata exige confiança em quem segura o maçarico e assina a entrega — não apenas comparar preço por grama em catálogo industrial.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <h3>Você fala direto com quem faz</h3>
+            <p>
+              Mais de 25 anos de ofício na bancada. O mesmo profissional que ouve a sua ideia e tira as medidas é quem lamina, forja, crava e dá acabamento à peça.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <h3>100% artesanal e sob medida</h3>
+            <p>
+              Não trabalhamos com estoque de peças prontas nem produção em massa. Cada anel, aliança ou pingente é construído manualmente para a anatomia e o uso real de quem vai vestir.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <h3>Segurança formal em Porto Alegre</h3>
+            <p>
+              Atendimento presencial com hora marcada, definição técnica do projeto, transparência no peso e teor do metal, contrato de encomenda e recibo.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PORTFÓLIO (MANTENDO AS 3 IMAGENS ATUAIS COM ESTRUTURA DE FICHA TÉCNICA) -->
+    <section id="galeria">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Trabalhos executados</span>
+          <h2>Peças nascidas na bancada</h2>
+          <p>
+            Cada projeto parte do metal bruto ou da transformação de uma joia de família, respeitando proporções, resistência estrutural e acabamento manual.
+          </p>
+        </div>
+
+        <div class="gallery">
+          <!-- Personalize o título, a linha técnica e o texto alt abaixo conforme a foto 1 -->
+          <figure class="piece-card">
+            <img src="402707_314726928580164_504772879_n.jpg" alt="Joia artesanal confeccionada à mão no ateliê A. & O. Gaudencio Orso em Porto Alegre" />
+            <figcaption>
+              <strong>Confecção sob encomenda</strong>
+              <span>Produção 100% manual em bancada · A. &amp; O. Gaudencio Orso</span>
+            </figcaption>
+          </figure>
+
+          <!-- Personalize a linha técnica abaixo com detalhes de peso/gema, se houver -->
+          <figure class="piece-card">
+            <img src="anel_arco_ouro18k.jpg" alt="Anel Arco em Ouro 18K forjado manualmente em Porto Alegre" />
+            <figcaption>
+              <strong>Anel Arco em Ouro 18K</strong>
+              <span>Forja manual em Ouro 18K amarelo · execução sob medida</span>
+            </figcaption>
+          </figure>
+
+          <!-- Personalize o título, a linha técnica e o texto alt abaixo conforme a foto 3 -->
+          <figure class="piece-card">
+            <img src="602300_470592619660260_719886244_n.jpg" alt="Peça de ourivesaria artesanal executada sob medida em Porto Alegre" />
+            <figcaption>
+              <strong>Joalheria bespoke e cravação</strong>
+              <span>Construção artesanal peça a peça · sem produção industrial</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-footer">
+          <a href="galeria.html" class="cta-button cta-secondary">Ver mais joias no portfólio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROCESSO E REGRAS DE METAL -->
+    <section id="processo" class="alt-band">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Como funciona a encomenda</span>
+          <h2>Do primeiro contato à entrega na bancada</h2>
+          <p>
+            Trabalhamos exclusivamente sob encomenda para garantir atenção integral ao seu projeto.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01 · ALINHAMENTO</span>
+            <h3>Briefing inicial</h3>
+            <p>Você nos conta pelo WhatsApp que peça deseja criar ou restaurar, o metal pretendido e se já possui ouro ou gemas.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">02 · PRESENCIAL</span>
+            <h3>Visita agendada</h3>
+            <p>No atendimento com hora marcada em Porto Alegre, conferimos medidas, avaliamos metal/gemas, definimos o projeto e firmamos o contrato.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">03 · BANCADA</span>
+            <h3>Execução manual</h3>
+            <p>Sua joia é laminada, forjada, soldada e cravada à mão, etapa por etapa, com rigor técnico no acabamento.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">04 · ENTREGA</span>
+            <h3>Conferência final</h3>
+            <p>Entrega presencial com conferência de ajuste, acabamento e orientações reais de conservação da peça.</p>
+          </div>
+        </div>
+
+        <div class="metal-box">
+          <h3>Como funciona o metal no seu projeto</h3>
+          <div class="metal-grid">
+            <div>
+              <strong>Ouro 18K (com o seu metal ou na cotação do dia)</strong>
+              <p>
+                Aceitamos o ouro do cliente — como joias antigas ou peças de família — para criar uma nova peça ou reformar, além da opção de adquirir o metal na cotação do dia. Todo material trazido passa por avaliação presencial na bancada (teor, peso e condição da liga). Não trabalhamos com sucata de origem ou composição desconhecida que comprometa a resistência e o acabamento da joia.
+              </p>
+            </div>
+            <div>
+              <strong>Prata 925 e Prata Britannia (958)</strong>
+              <p>
+                Nos projetos em prata — incluindo a Prata Britannia 958, de maior pureza — o metal é fornecido diretamente pelo ateliê e já entra no orçamento da confecção. Também trabalhamos com gemas naturais fornecidas pelo cliente ou selecionadas para o projeto.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PERGUNTAS FREQUENTES -->
+    <section id="duvidas">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Transparência</span>
+          <h2>Dúvidas frequentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Vocês têm alianças ou joias à pronta-entrega?</summary>
+            <p>
+              Não. Nosso trabalho é 100% sob encomenda e não mantemos mostruário de peças prontas. Cada joia é projetada e executada manualmente para o cliente.
+            </p>
+          </details>
+
+          <details>
+            <summary>Posso usar meu próprio ouro ou transformar uma joia de família?</summary>
+            <p>
+              Sim. Aceitamos o metal do cliente tanto para criar uma peça nova quanto para reaproveitar ouro e gemas de joias antigas. O material é conferido presencialmente no atendimento agendado para verificar teor e condição da liga antes de ir para a bancada — garantindo segurança metalúrgica e evitando riscos de sucata de origem desconhecida.
+            </p>
+          </details>
+
+          <details>
+            <summary>Qual a diferença entre uma joia forjada à mão e uma comprada em loja online?</summary>
+            <p>
+              Peças de e-commerce em massa costumam ser fundidas em série com paredes finas e medidas padronizadas. Na forja manual de bancada, o metal é laminado e trabalhado para ganhar densidade, resistência ao uso diário e encaixe anatômico sob medida — além de você contar com um ourives real em Porto Alegre para ajustes e manutenção futura.
+            </p>
+          </details>
+
+          <details>
+            <summary>Vocês fazem reformas e restaurações de joias?</summary>
+            <p>
+              Sim. Avaliamos presencialmente peças em ouro e prata para restauração estrutural, ajuste de aro, recuperação de garras, cravação de gemas e transformação completa de joias antigas.
+            </p>
+          </details>
+
+          <details>
+            <summary>Como funciona o orçamento e o agendamento?</summary>
+            <p>
+              O primeiro alinhamento acontece pelo WhatsApp para entendermos a ideia e a viabilidade técnica. Projetos sob medida são definidos em atendimento presencial com hora marcada em Porto Alegre, com contrato formal e transparência total sobre metal e mão de obra.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTATO COM PRÉ-QUALIFICAÇÃO DIRETO PARA O WHATSAPP -->
+    <section id="contato" class="alt-band">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Atendimento com hora marcada</span>
+          <h2>Conte sobre o seu projeto</h2>
+          <p>
+            Preencha os campos abaixo para iniciar a conversa já organizada no WhatsApp do ateliê.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <form id="briefing-form">
+            <div class="field-group">
+              <label for="nome">Seu nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Como prefere ser chamado(a)" required />
+            </div>
+
+            <div class="field-group">
+              <label for="tipo">Tipo de projeto</label>
+              <select id="tipo" name="tipo" required>
+                <option value="Alianças sob medida">Alianças sob medida</option>
+                <option value="Anel ou solitário">Anel ou solitário</option>
+                <option value="Pingente, brinco ou colar">Pingente, brinco ou colar</option>
+                <option value="Reforma ou restauração de joia">Reforma ou restauração de joia</option>
+                <option value="Outro projeto sob encomenda">Outro projeto sob encomenda</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="metal">Metal desejado</label>
+              <select id="metal" name="metal" required>
+                <option value="Ouro 18K — já possuo ouro para utilizar">Ouro 18K — já possuo ouro para utilizar</option>
+                <option value="Ouro 18K — adquirir metal na cotação">Ouro 18K — adquirir metal na cotação</option>
+                <option value="Prata 925 ou Prata Britannia (958)">Prata 925 ou Prata Britannia (958)</option>
+                <option value="Ainda quero avaliar com o ourives">Ainda quero avaliar com o ourives</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="mensagem">Detalhes da ideia (gema, referência ou prazo)</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Ex.: tenho uma pedra de família para cravar, ou gostaria de agendar horário para definir um par de alianças..." required></textarea>
+            </div>
+
+            <button type="submit">Iniciar conversa pelo WhatsApp</button>
+          </form>
+
+          <p class="contact-note">
+            Atendimento presencial exclusivamente mediante agendamento em Porto Alegre · RS.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/5551992619386?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20A.%20%26%20O.%20Gaudencio%20Orso%20e%20gostaria%20de%20agendar%20um%20atendimento."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar pelo WhatsApp"
+  >
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
   </a>
 
   <footer>
-   <!-- Linhas "em branco" para empurrar o ícone para cima -->
-    <div style="height: 10px;"></div>
-   
-    
-    
-    <a href="https://www.instagram.com/gaudencio_orso" target="_blank">
-      <img src="insta1.png" alt="Instagram" style="width: 48px; height: 48px;">
-    </a>
-    <!-- Linhas "em branco" para empurrar o ícone para cima -->
-    <div style="height: 10px;"></div> 
-    © 2025 A. & O. Gaudencio Orso · Joalheria artesanal em Porto Alegre · RS
-    
-    <div style="height: 10px;"></div>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/gaudencio_orso" target="_blank" rel="noopener noreferrer">
+        <img src="insta1.png" alt="Instagram A. & O. Gaudencio Orso" />
+        <span>@gaudencio_orso</span>
+      </a>
+    </div>
 
+    <p>© 2026 A. &amp; O. Gaudencio Orso · G. F. F. GONCALVES LTDA</p>
+    <!-- Opcional: acrescente o CNPJ e o link das avaliações do Perfil da Empresa no Google abaixo -->
+    <p>Joalheria bespoke e ourivesaria artesanal em Porto Alegre · RS</p>
   </footer>
+
+  <script>
+    document.getElementById('briefing-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      var nome = document.getElementById('nome').value.trim();
+      var tipo = document.getElementById('tipo').value;
+      var metal = document.getElementById('metal').value;
+      var mensagem = document.getElementById('mensagem').value.trim();
+
+      var texto =
+        'Olá, vim pelo site da A. & O. Gaudencio Orso.\n' +
+        'Nome: ' + nome + '\n' +
+        'Projeto: ' + tipo + '\n' +
+        'Metal: ' + metal + '\n' +
+        'Detalhes: ' + mensagem;
+
+      var url = 'https://wa.me/5551992619386?text=' + encodeURIComponent(texto);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  </script>
 
 </body>
 </html>
