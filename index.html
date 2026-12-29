@@ -1,5 +1,485 @@
 <!DOC<!<!DOCTYPE html>
+<html lang=<!DOCTYPE html>
 <html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="logo27.png" type="image/png" />
+  <title>A. &amp; O. Gaudencio Orso | Joalheria Bespoke em Porto Alegre</title>
+  <meta name="description" content="Joalheria bespoke feita à mão no Centro Histórico de Porto Alegre (Av. Borges de Medeiros, 929). Ouro 18K, Prata Britannia 958, gemas naturais, restauração e reparo de joias. Atendimento somente com hora marcada." />
+  <link rel="canonical" href="https://www.gaudencioorso.com/" />
+  <meta property="og:image" content="https://img1.wsimg.com/isteam/ip/ff094da8-9256-442a-909a-7f06bc56313c/jewelry-repair-near-me.jpg" />
+  <meta name="theme-color" content="#ffd700" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "JewelryStore",
+    "name": "Argenteria & Ourivesaria Gaudencio Orso",
+    "alternateName": "A. & O. Gaudencio Orso",
+    "description": "Joalheria bespoke e ourivesaria artesanal no Centro Histórico de Porto Alegre. Criação sob medida em Ouro 18K, Prata Britannia (958), gemas naturais, restauração e reparo de joias. Atendimento somente com hora marcada.",
+    "url": "https://www.gaudencioorso.com/",
+    "telephone": "+55-51-99261-9386",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Borges de Medeiros, 929 - Centro Histórico",
+      "addressLocality": "Porto Alegre",
+      "addressRegion": "RS",
+      "addressCountry": "BR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/gaudencio_orso"
+    ]
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background-color: #fffaf2;
+      color: #333;
+      text-align: center;
+      padding-top: 80px;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 70px;
+      background-color: #fff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 30px;
+      z-index: 1000;
+    }
+
+    header img.logo {
+      height: 50px;
+      display: block;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #333;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #d4af37;
+    }
+
+    h1 {
+      font-size: clamp(1.9em, 5vw, 3em);
+      margin-bottom: 0.3em;
+      color: #333;
+    }
+
+    h2 {
+      font-size: clamp(1.35em, 3.5vw, 1.8em);
+      margin-bottom: 0.6em;
+      color: #333;
+    }
+
+    p {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1em;
+      line-height: 1.65;
+      max-width: 680px;
+      margin: 0 auto 1.3em;
+    }
+
+    .subtitle {
+      font-size: 1.2em;
+      color: #555;
+    }
+
+    .aviso-hora {
+      font-size: 0.95em;
+      color: #333;
+      font-weight: 700;
+    }
+
+    .nota-discreta {
+      font-size: 0.9em;
+      color: #666;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 12px 24px;
+      margin: 16px auto;
+      background-color: #ffd700;
+      color: #333;
+      font-size: 0.92em;
+      font-weight: 600;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+      transition: background-color 0.3s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #e6c200;
+    }
+
+    img.hero {
+      max-width: 100%;
+      height: auto;
+      margin: 24px auto;
+      border-radius: 12px;
+      display: block;
+    }
+
+    section {
+      margin: 56px auto;
+      max-width: 1050px;
+      padding: 0 20px;
+      scroll-margin-top: 90px;
+    }
+
+    hr.divisor {
+      border: none;
+      border-top: 1px solid #ece3d5;
+      max-width: 680px;
+      margin: 48px auto;
+    }
+
+    .bloco-texto {
+      max-width: 680px;
+      margin: 0 auto;
+      background-color: #fff;
+      padding: 28px 26px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      text-align: left;
+    }
+
+    .bloco-texto h3 {
+      font-size: 1.05em;
+      margin: 0 0 8px;
+      color: #333;
+    }
+
+    .bloco-texto p {
+      max-width: none;
+      margin: 0 0 18px;
+      color: #444;
+    }
+
+    .bloco-texto p:last-child {
+      margin-bottom: 0;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      display: block;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    .endereco-box {
+      max-width: 500px;
+      margin: 0 auto 24px;
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.95em;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    .endereco-box a {
+      color: #a67c00;
+      font-weight: 700;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      background-color: #fff;
+      color: #333;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    button[type="submit"] {
+      background-color: #ffd700;
+      color: #333;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.95em;
+      border: none;
+      padding: 13px;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+      transition: background-color 0.3s ease;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #e6c200;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25d366;
+      border-radius: 50%;
+      width: 58px;
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      z-index: 999;
+    }
+
+    .whatsapp-float svg {
+      width: 32px;
+      height: 32px;
+      fill: #fff;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 10px 20px 85px;
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.9em;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    footer a img {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 12px;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(16px);
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding-top: 70px;
+      }
+
+      header {
+        height: 62px;
+        padding: 0 14px;
+      }
+
+      header img.logo {
+        height: 36px;
+      }
+
+      nav a {
+        margin-left: 14px;
+        font-size: 0.85em;
+      }
+
+      .subtitle {
+        font-size: 1.05em;
+      }
+
+      .bloco-texto {
+        padding: 20px 18px;
+      }
+
+      .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        bottom: 16px;
+        right: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html">
+      <img src="logo26.png" alt="Logotipo A. & O. Gaudencio Orso" class="logo" />
+    </a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="galeria.html">Joias</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre" class="fade-in">
+    <h1>A. &amp; O. Gaudencio Orso</h1>
+    <p class="subtitle">
+      Joalheria <strong>bespoke</strong> forjada 100% à mão. Criamos peças únicas em Ouro 18K, Prata Britannia (958) e gemas naturais — sem mostruário pronto e sem fundição em série. Também realizamos restauração e reparo de joias.
+    </p>
+    <p class="aviso-hora">
+      Atendimento presencial somente com hora marcada (agendamento prévio) · Av. Borges de Medeiros, 929 · Centro Histórico · Porto Alegre
+    </p>
+
+    <a href="https://wa.me/5551992619386?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20A.%20%26%20O.%20Gaudencio%20Orso%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="cta-button">
+      Agendar atendimento via WhatsApp
+    </a>
+
+    <img class="hero" src="https://img1.wsimg.com/isteam/ip/ff094da8-9256-442a-909a-7f06bc56313c/jewelry-repair-near-me.jpg" alt="Ourivesaria artesanal e trabalho de bancada na A. & O. Gaudencio Orso em Porto Alegre" />
+
+    <h2>Por que escolher uma oficina real</h2>
+    <p>
+      Com mais de 25 anos de bancada em Porto Alegre, você fala diretamente com o ourives que lamina, forja, crava e assina a entrega da sua peça. Encomendar uma joia em ouro ou prata exige confiança em quem segura o maçarico — não apenas comparar preço por grama em catálogo industrial.
+    </p>
+    <p class="nota-discreta">
+      Não vendemos alianças em série pela internet: cada joia é construída sob medida na bancada, com contrato e transparência no metal.
+    </p>
+  </section>
+
+  <hr class="divisor" />
+
+  <section id="galeria" class="fade-in">
+    <h2>Peças feitas na bancada</h2>
+    <div class="gallery">
+      <img src="402707_314726928580164_504772879_n.jpg" alt="Joia artesanal confeccionada sob encomenda em Porto Alegre" />
+      <img src="anel_arco_ouro18k.jpg" alt="Anel Arco em Ouro 18K forjado manualmente em Porto Alegre" />
+      <img src="602300_470592619660260_719886244_n.jpg" alt="Joalheria bespoke executada à mão na A. & O. Gaudencio Orso" />
+    </div>
+    <a href="galeria.html" class="cta-button">Ver mais joias</a>
+  </section>
+
+  <hr class="divisor" />
+
+  <section id="como-funciona" class="fade-in">
+    <h2>Como funciona o metal e o orçamento</h2>
+    <div class="bloco-texto">
+      <h3>Ouro 18K — com o seu metal</h3>
+      <p>
+        Aceitamos o ouro do cliente (joias antigas ou peças de família) para criar uma peça nova ou reformar. Nesse caso, o cliente paga a <strong>mão de obra artesanal</strong> da confecção (e eventual complemento de metal, caso falte peso). Todo material passa por avaliação presencial na bancada quanto a teor, peso e condição da liga — não trabalhamos com sucata de origem desconhecida.
+      </p>
+
+      <h3>Ouro 18K — sem metal próprio</h3>
+      <p>
+        Quando você não traz o metal, o orçamento é composto pelo <strong>valor do ouro na cotação do dia somado à mão de obra artesanal</strong> do projeto.
+      </p>
+
+      <h3>Prata 925 e Prata Britannia (958)</h3>
+      <p>
+        Nos projetos em prata, o metal é fornecido pelo ateliê e já entra no valor da confecção. Também trabalhamos com gemas naturais do cliente ou selecionadas sob demanda.
+      </p>
+
+      <h3>Restauração, reparos e atendimento</h3>
+      <p>
+        Também realizamos reparos, ajustes de aro, soldas, cravação e restauração de joias. Todo atendimento presencial acontece na <strong>Av. Borges de Medeiros, 929 (Centro Histórico)</strong>, <strong>somente com hora marcada</strong> mediante agendamento prévio — não realizamos atendimento sem reserva ou na hora.
+      </p>
+    </div>
+  </section>
+
+  <hr class="divisor" />
+
+  <section id="contato" class="fade-in">
+    <h2>Entre em contato e agende seu horário</h2>
+    <div class="endereco-box">
+      Av. Borges de Medeiros, 929 · Centro Histórico · Porto Alegre – RS<br />
+      <strong>Atendimento somente com hora marcada</strong> (não atendemos na hora)<br />
+      <a href="https://www.google.com/maps/search/?api=1&query=Av.+Borges+de+Medeiros%2C+929+-+Centro+Hist%C3%B3rico%2C+Porto+Alegre+-+RS" target="_blank" rel="noopener noreferrer">Ver no Google Maps</a>
+    </div>
+
+    <form id="contato-form">
+      <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+      <select id="servico" name="servico" required>
+        <option value="Criação de joia ou alianças sob medida">Criação de joia ou alianças sob medida</option>
+        <option value="Restauração, reforma ou reparo de joia">Restauração, reforma ou reparo de joia</option>
+        <option value="Usar meu próprio ouro em uma nova peça">Usar meu próprio ouro em uma nova peça</option>
+      </select>
+      <textarea id="mensagem" name="mensagem" placeholder="Conte sua ideia ou o reparo necessário para agendarmos um horário" rows="4" required></textarea>
+      <button type="submit">Solicitar agendamento via WhatsApp</button>
+    </form>
+  </section>
+
+  <a class="whatsapp-float" href="https://wa.me/5551992619386?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20A.%20%26%20O.%20Gaudencio%20Orso%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.002 3C8.832 3 3 8.832 3 16.002c0 2.536.734 4.9 1.998 6.898L3.69 28.5l5.76-1.264A12.94 12.94 0 0 0 16.002 29C23.172 29 29 23.172 29 16.002 29 8.832 23.172 3 16.002 3zm0 23.72a10.67 10.67 0 0 1-5.442-1.488l-.39-.232-3.418.75.736-3.332-.254-.406A10.67 10.67 0 0 1 5.28 16.002c0-5.912 4.81-10.722 10.722-10.722 5.912 0 10.72 4.81 10.72 10.722 0 5.912-4.808 10.718-10.72 10.718zm5.88-8.028c-.322-.162-1.908-.942-2.204-1.05-.296-.108-.51-.162-.726.162-.216.322-.832 1.05-1.02 1.266-.188.216-.376.242-.698.08-.322-.162-1.362-.502-2.594-1.602-.96-.856-1.608-1.912-1.796-2.234-.188-.322-.02-.496.142-.656.144-.144.322-.376.484-.564.162-.188.216-.322.322-.538.108-.216.054-.404-.026-.564-.08-.162-.726-1.748-.994-2.394-.262-.63-.528-.544-.726-.554l-.618-.01c-.216 0-.564.08-.86.404-.296.322-1.128 1.102-1.128 2.688 0 1.586 1.154 3.118 1.316 3.334.162.216 2.272 3.468 5.504 4.864.768.332 1.368.53 1.836.678.772.246 1.474.212 2.028.128.618-.092 1.908-.78 2.176-1.534.268-.752.268-1.398.188-1.534-.08-.134-.296-.214-.618-.376z" />
+    </svg>
+  </a>
+
+  <footer>
+    <a href="https://www.instagram.com/gaudencio_orso" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <img src="insta1.png" alt="Instagram" />
+    </a>
+    <div>© 2026 Argenteria &amp; Ourivesaria Gaudencio Orso</div>
+    <div>Av. Borges de Medeiros, 929 · Centro Histórico · Porto Alegre – RS</div>
+    <div>Joalheria bespoke, restauração e reparo · <strong>Atendimento somente com hora marcada</strong></div>
+  </footer>
+
+  <script>
+    document.getElementById('contato-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nome = document.getElementById('nome').value.trim();
+      var servico = document.getElementById('servico').value;
+      var msg = document.getElementById('mensagem').value.trim();
+      var texto =
+        'Olá, vim pelo site da A. & O. Gaudencio Orso e gostaria de agendar um horário.\n' +
+        'Nome: ' + nome + '\n' +
+        'Assunto: ' + servico + '\n' +
+        'Mensagem: ' + msg;
+      window.open('https://wa.me/5551992619386?text=' + encodeURIComponent(texto), '_blank', 'noopener,noreferrer');
+    });
+  </script>
+
+</body>
+</html>
+"pt-br">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
